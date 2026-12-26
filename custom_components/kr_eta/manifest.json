@@ -8,8 +8,6 @@
   "dependencies": [],
   "documentation": "https://github.com/suapapa/ha_kr-eta/",
   "iot_class": "cloud_polling",
-  "requirements": [
-    "requests"
-  ],
+  "requirements": [],
   "version": "0.2"
 }
